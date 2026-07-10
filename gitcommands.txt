@@ -1,0 +1,59 @@
+1.git init
+2.git status
+3.git add
+4.git commit -m"add text"
+5.git restore
+  846  git status
+  847  git add testing.py
+  848  git status
+  849  git rm --cachhed testing.py
+  850  git status
+  851  git commit -m"added text testing files"
+  852  git status
+  853  rm testing.py
+  854  git restore testing.py
+  855  history
+  856  git status
+  857  git add gitcommands.txt
+  858  git status
+  859  git commit -m"added git commands"
+  860  git status
+  861  sudo reboot
+  862* echo $XDG_CURRENT_DESKTOP
+  863  clear
+  864  git remote add origin https://github.com/fahimurrahman546/github-for-devops-workshop.git
+  865  git remote -v
+  866  git push origin master
+  867  git remote set-url origin https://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@github.com/fahimurrahman546/github-for-devops-workshop.git
+  868  clear
+  869  git remote -v
+  870  git push origin master
+  871  ls
+  872* cd
+  873* cd documents
+  874* cd frk
+  875* clear
+  876* ls
+  877* cd frk
+  878* mkdir devops demo
+  879* cd
+  880* cd devops demo
+  881* mkdir git
+  882* mkdir git-
+  883* mkdir git-demo
+  884* rm git-demo
+  885* rm git-demi
+  886* rm git-demo
+  887* ls
+  888* rm git-
+  889* cd git-demo
+  890* git clonehttps://github.com/fahimurrahman546/github-for-devops-workshop.git
+  891* git clone https://github.com/fahimurrahman546/github-for-devops-workshop.git
+  892* cd
+  893* pwd
+  894* cd git-demo
+  895* cd
+  896* ls
+  897* cd github-for-devops
+  898* cd github-for-devops-workshop
+  899* ls
